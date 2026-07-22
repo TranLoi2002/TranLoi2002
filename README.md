@@ -30,15 +30,6 @@ Building modern web applications and AI-powered products.
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TranLoi2002&show_icons=true&theme=transparent&hide_border=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TranLoi2002&layout=compact&theme=transparent&hide_border=true"/>
-</p>
-
----
-
 ## 🔥 Contribution Streak
 
 <p align="center">
@@ -54,7 +45,7 @@ Building modern web applications and AI-powered products.
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
   </a>
 
-  <a href="mailto:YOUR_EMAIL@gmail.com">
+  <a href="mailto:tranloi09012002@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
   </a>
 
