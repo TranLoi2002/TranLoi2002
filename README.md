@@ -1,75 +1,108 @@
-# Hi 👋, I'm Loi Tran
+<h1 align="center">
+  Hi 👋, I'm Loi Tran
+</h1>
 
-### Full Stack Developer | AI Engineer
+<h3 align="center">
+Full Stack Developer • AI Engineer • Next.js Developer
+</h3>
 
-Building modern web applications and AI-powered products.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3500&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI+Application+Developer;Next.js+%2B+React+Developer;Firebase+%7C+Google+Cloud;Always+Learning+New+Technologies" />
+</p>
 
 ---
 
 ## 🚀 Tech Stack
 
-### Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,html,css" />
-</p>
-
-### Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,firebase,mongodb" />
-</p>
-
-### AI & Cloud
-<p>
-  <img src="https://skillicons.dev/icons?i=gcp,docker" />
-</p>
-
-### Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,nodejs,express,firebase,mongodb,tailwind,html,css,docker,gcp,git,github,vscode,figma,postman&perline=9" />
 </p>
 
 ---
 
-## 🔥 Contribution Streak
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=TranLoi2002&theme=transparent&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=TranLoi2002&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TranLoi2002&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </p>
 
 ---
 
-## 🌐 Connect with Me
+## 🔥 GitHub Streak
 
-<p align="left">
-  <a href="https://github.com/TranLoi2002">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-  </a>
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=TranLoi2002&theme=tokyonight&hide_border=true"/>
+</p>
 
-  <a href="mailto:tranloi09012002@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
-  </a>
+---
 
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-  </a>
+## 📈 Contribution Graph
 
-  <a href="https://facebook.com/YOUR_FACEBOOK">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook"/>
-  </a>
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=TranLoi2002&theme=tokyo-night&hide_border=true"/>
+</p>
+
+---
+
+## 🏆 GitHub Trophy
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=TranLoi2002&theme=tokyonight&no-frame=true&margin-w=15&margin-h=15"/>
 </p>
 
 ---
 
 ## 💻 Current Focus
 
-- 🤖 AI Applications
-- 🚀 Next.js & React
-- 🔥 Firebase & Google Cloud
-- ⚡ API Development
-- 🎨 UI/UX & Automation
+```text
+🤖 AI Applications
+🚀 Next.js & React
+🔥 Firebase
+☁️ Google Cloud
+⚡ REST APIs
+🎨 UI/UX
+```
+
+---
+
+## 🌐 Connect
+
+<p align="center">
+
+<a href="https://github.com/TranLoi2002">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="mailto:tranloi09012002@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://facebook.com/YOUR_FACEBOOK">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook"/>
+</a>
+
+</p>
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=TranLoi2002&style=flat-square&color=blue" />
+<img src="https://komarev.com/ghpvc/?username=TranLoi2002&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
+
 </p>
