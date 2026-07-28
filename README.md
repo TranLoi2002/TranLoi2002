@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0f2027,100:203a43&height=200&section=header&text=Tran%20Van%20Loi&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Junior%20Full-Stack%20Developer%20%7C%201.5%2B%20Years%20Experience%20%7C%20Java%20%2B%20Spring%20Boot%20%2B%20ReactJS&descAlignY=58&descSize=15" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3500&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Java+%2B+Spring+Boot;ReactJS+%2B+TypeScript;Firebase+%7C+AI+API+Integration;Building+AI+Agents" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3500&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Java+%2B+Spring+Boot;ReactJS+%2B+TypeScript;Firebase+%7C+AI+API+Integration" />
 
 🎓 IUH — Software Engineering (2021–2025) &nbsp;|&nbsp; 📍 Ho Chi Minh City &nbsp;|&nbsp; 🌐 [tranloi2002.github.io](https://tranloi2002.github.io/)
 
